@@ -441,27 +441,27 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation, onNavi
 
   const journeySteps = [
     {
-      step: '2025',
+      step: 'June,2025',
       title: 'Founded',
       desc: 'Entice Innovations was born with a clear mission — be the premium digital partner that ambitious businesses trust. Started with a small team and a big vision.',
       icon: <Rocket className="w-5 h-5 text-[#0066FF]" />
     },
     {
-      step: '2025',
+      step: 'September,2025',
       title: 'First 50 Clients ',
       desc: 'Secured our first enterprise partnerships across fintech, retail, and professional services. Delivered measurable growth for every single one.',
       icon: <Handshake className="w-5 h-5 text-[#0066FF]" />
     },
     {
-      step: '2026',
+      step: 'March,2026',
       title: '100%',
       desc: 'Backed by 100% payroll precision and zero statutory filing penalties across growing startups and enterprises.',
       icon: <Cpu className="w-5 h-5 text-[#0066FF]" />
     },
     {
-      step: '2026',
-      title: 'PAN India Expansion',
-      desc: 'Expanded operations across India, empowering fast-growing enterprises with decentralized talent acquisition and comprehensive workforce management.',
+      step: 'November,2026',
+      title: 'Global Expansion',
+      desc: 'Expanded operations across Global, empowering fast-growing enterprises with decentralized talent acquisition and comprehensive workforce management.',
       icon: <Trophy className="w-5 h-5 text-[#0066FF]" />
     }
   ];
