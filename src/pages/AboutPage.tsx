@@ -441,25 +441,29 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation, onNavi
 
   const journeySteps = [
     {
-      step: 'June,2025',
+      year: '2025',
+      month: 'June',
       title: 'Founded',
       desc: 'Entice Innovations was born with a clear mission — be the premium digital partner that ambitious businesses trust. Started with a small team and a big vision.',
       icon: <Rocket className="w-5 h-5 text-[#0066FF]" />
     },
     {
-      step: 'September,2025',
+      year: '2025',
+      month: 'September',
       title: 'First 50 Clients ',
       desc: 'Secured our first enterprise partnerships across fintech, retail, and professional services. Delivered measurable growth for every single one.',
       icon: <Handshake className="w-5 h-5 text-[#0066FF]" />
     },
     {
-      step: 'March,2026',
+      year: '2026',
+      month: 'March',
       title: '100%',
       desc: 'Backed by 100% payroll precision and zero statutory filing penalties across growing startups and enterprises.',
       icon: <Cpu className="w-5 h-5 text-[#0066FF]" />
     },
     {
-      step: 'November,2026',
+      year: '2026',
+      month: 'November',
       title: 'Global Expansion',
       desc: 'Expanded operations across Global, empowering fast-growing enterprises with decentralized talent acquisition and comprehensive workforce management.',
       icon: <Trophy className="w-5 h-5 text-[#0066FF]" />
@@ -605,11 +609,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation, onNavi
               return (
                 <div key={idx} className="relative flex md:items-center">
                   <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-14 h-14 rounded-full bg-white border-2 border-[#0066FF] text-[#0066FF] font-bold text-sm items-center justify-center shadow-md z-10">
-                    {step.step}
+                    {step.year}
                   </div>
 
                   <TiltProcessCard
-                    step={step.step}
+                    step={`${step.month} ${step.year}`}
                     title={step.title}
                     desc={step.desc}
                     icon={step.icon}
